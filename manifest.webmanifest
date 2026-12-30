@@ -1,0 +1,27 @@
+{
+  "name": "تقرير مقايسة الترميم والتأهيل",
+  "short_name": "تقرير المقايسة",
+  "description": "تقارير مقايسات ترميم وتأهيل الصالات الرياضية بالصور - TBC",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#19355C",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
